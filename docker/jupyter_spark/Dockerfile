@@ -78,7 +78,8 @@ ENV IJAVA_CLASSPATH=/opt/spark/jars/*
 RUN curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64-2.10.4.zip" -o "awscliv2.zip" \
     && unzip awscliv2.zip \
     && ./aws/install \
-    && rm awscliv2.zip
+    && rm awscliv2.zip \
+    && rm -R aws
 
 # Устанавливаем необходимые пакеты и зависимости
 COPY requirements.txt /

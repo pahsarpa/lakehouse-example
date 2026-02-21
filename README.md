@@ -10,7 +10,7 @@
 ---
 ## Project structure
 
-- **docker** - Папка для сборки образов  
+- **docker** - Папка для сборки docker образов  
 - **jupyter** - Jupyter notebooks
 - **docker-compose.yml** - файл с конфигурацией сервисов для запуска в docker
 
@@ -26,5 +26,13 @@
 - [Jupyter](http://localhost:8888/)
 - [MinIO UI](http://localhost:9077/)
 - [Spark History Server](http://localhost:18080/)
+- [Spark Standalone Master UI](http://localhost:9090/)
+- [Spark Session UI](http://localhost:4040/)
 - [Trino](http://localhost:8084/ui/)
-- PostgreSQL Iceberg Rest - address: localhost:5441, user: iceberg, password: iceberg, database: metastore_db;
+- PostgreSQL Iceberg Rest:
+  - host: *localhost*
+  - port: *5441*
+  - database: *metastore_db*
+  - user: *iceberg*
+  - password: *iceberg*
+
